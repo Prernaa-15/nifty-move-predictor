@@ -1,0 +1,7 @@
+# Assignment data and grader belong to the assignment provider and are not redistributed.
+data/
+evaluator/
+test_predictions.py
+user_historical_info.csv
+__pycache__/
+*.pyc
